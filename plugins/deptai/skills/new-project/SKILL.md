@@ -3,7 +3,7 @@ name: new-project
 description: |
   Legt ein neues Projekt unter `projects/YYYY-MM-DD_[slug]/` an mit standardisierter Struktur (README.md, output/, notes/). Triggert bei Phrasen wie "neues projekt", "starte projekt", "lege ein projekt an", "projektordner", "new project", "projekt anlegen".
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Neues Projekt anlegen

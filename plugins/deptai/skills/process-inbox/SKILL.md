@@ -3,7 +3,7 @@ name: process-inbox
 description: |
   Verarbeitet die Elemente im `inbox/`-Ordner — bestimmt pro Element, was damit geschehen soll, und führt die Aktion aus oder delegiert sie. Triggert bei Phrasen wie "inbox verarbeiten", "neue Dateien checken", "kümmere dich um die Inbox", "process inbox", oder beim Sessionstart wenn dort Elemente liegen.
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Inbox verarbeiten

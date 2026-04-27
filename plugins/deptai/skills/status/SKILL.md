@@ -3,7 +3,7 @@ name: status
 description: |
   Gibt einen kompakten Überblick über den aktuellen Stand der Niederlassung — aktive Projekte, offene Inbox-Elemente, aktuelles Team, jüngste Recherchen. Triggert bei Phrasen wie "status", "was läuft", "überblick", "stand der dinge", "wo stehen wir", "zeig mir den überblick".
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Status der Niederlassung

@@ -13,7 +13,7 @@ claude plugin marketplace add .
 Then install a plugin by name:
 
 ```bash
-claude plugin install deptai@claude-marketplace
+claude plugin install deptai@entidia-marketplace
 ```
 
 For external marketplace repositories, Claude Code can use a GitHub repository or Git path as the marketplace source. Keep plugin `source` values valid relative to the marketplace repository.
@@ -22,7 +22,7 @@ For the GitHub marketplace release:
 
 ```text
 /plugin marketplace add entidia/claude-marketplace
-/plugin install deptai@claude-marketplace
+/plugin install deptai@entidia-marketplace
 ```
 
 ## Test a Plugin Locally
@@ -53,7 +53,7 @@ Use the repository validation script for marketplace and plugin JSON checks:
 
 ```bash
 claude plugin marketplace add .
-claude plugin install deptai@claude-marketplace
+claude plugin install deptai@entidia-marketplace
 claude --plugin-dir ./plugins/deptai
 claude plugin validate ./plugins/deptai
 ```

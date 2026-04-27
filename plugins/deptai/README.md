@@ -69,7 +69,7 @@ Wenn das Plugin in einem Git-Repo veröffentlicht ist, das eine `.claude-plugin/
 2. **Plugin installieren**:
 
    ```
-   /plugin install deptai@claude-marketplace
+   /plugin install deptai@entidia-marketplace
    ```
 
    Alternativ den interaktiven Browser nutzen: `/plugin` → `deptai` auswählen → Enter.
@@ -89,7 +89,7 @@ Wenn du dieses Repo lokal geklont hast und ohne Git-Hosting installieren willst,
 
 ```
 /plugin marketplace add /pfad/zum/claude-marketplace
-/plugin install deptai@claude-marketplace
+/plugin install deptai@entidia-marketplace
 ```
 
 Ab dann wie unter B1 weiter (Niederlassungs-Ordner anlegen, `claude` starten, Onboarding läuft automatisch).

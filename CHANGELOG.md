@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Fix DeptAi plugin hook loading by using the plugin-specific `hooks/hooks.json` wrapper format.
+- Rebuild the DeptAi release package with the corrected SessionStart hook configuration.
+
 ## 1.0.2
 
 - Add the DeptAi plugin to the marketplace.

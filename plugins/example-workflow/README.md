@@ -16,7 +16,7 @@ Install through the marketplace from the repository root:
 
 ```bash
 claude plugin marketplace add .
-claude plugin install example-workflow@claude-marketplace
+claude plugin install example-workflow@entidia-marketplace
 ```
 
 For local development, run the plugin directly:

@@ -3,7 +3,7 @@ name: hire
 description: |
   Stellt einen neuen KI-Mitarbeiter für die DeptAi-Niederlassung ein. Triggert bei Phrasen wie "hire", "stelle jemanden ein", "neuen Mitarbeiter", "wir brauchen jemanden für …", "neue Rolle", "neuen Spezialisten einstellen".
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Neuen Mitarbeiter einstellen

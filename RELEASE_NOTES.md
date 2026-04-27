@@ -1,10 +1,10 @@
-# DeptAi Marketplace v1.0.2
+# DeptAi Marketplace v1.0.3
 
 ## Highlights
 
-- Adds `deptai`, a German-language virtual AI branch office plugin for Claude Code and Claude Cowork.
-- Includes onboarding, hiring, firing, inbox processing, project creation, status reporting, HR, and research workflows.
-- Registers the marketplace as `claude-marketplace` for GitHub-based installation.
+- Fixes DeptAi activation in Claude Code by correcting the plugin hook configuration format.
+- Resolves the `Hook load failed` error caused by `SessionStart` being defined at the root of `hooks/hooks.json`.
+- Keeps the DeptAi onboarding, HR, research, inbox, project, and status workflows unchanged.
 
 ## Installation
 
@@ -12,14 +12,14 @@ From Claude Code:
 
 ```text
 /plugin marketplace add entidia/claude-marketplace
-/plugin install deptai@claude-marketplace
+/plugin install deptai@entidia-marketplace
 ```
 
 For local testing from this repository:
 
 ```bash
 claude plugin marketplace add .
-claude plugin install deptai@claude-marketplace
+claude plugin install deptai@entidia-marketplace
 claude --plugin-dir ./plugins/deptai
 ```
 
@@ -40,6 +40,7 @@ Before publishing:
 
 ```bash
 ./scripts/validate.sh
+claude plugin validate ./plugins/deptai
 ./scripts/package-plugin.sh deptai
 zipinfo -1 dist/deptai.zip
 ```

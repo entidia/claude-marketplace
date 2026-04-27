@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "entidia-marketplace",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Claude plugin marketplace with DeptAi and installable example plugins.",
   "owner": {
     "name": "entidia (Markus Deuerlein)",
@@ -12,7 +12,7 @@
       "name": "deptai",
       "source": "./plugins/deptai",
       "description": "Virtuelle KI-Niederlassung — baue dir mit wenigen Klicks ein Team aus KI-Agenten, das fuer dich arbeitet.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Markus Deuerlein",
         "email": "deuerlein@entidia.de"

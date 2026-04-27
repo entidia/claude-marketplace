@@ -3,7 +3,7 @@ name: onboard
 description: |
   Diese Skill richtet eine neue DeptAi-Niederlassung im aktuellen Arbeitsverzeichnis ein, wenn `company/profile.md` noch nicht existiert. Triggert bei Phrasen wie "onboarding", "einrichten", "neue Niederlassung", "DeptAi starten" sowie automatisch beim ersten Sessionstart, wenn das Profil fehlt.
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Onboarding der Niederlassung

@@ -3,7 +3,7 @@ name: fire
 description: |
   Entlässt einen KI-Mitarbeiter aus dem aktiven Team — die Profil-Datei wird ins Archiv verschoben, nicht gelöscht. Triggert bei Phrasen wie "entlasse", "fire", "wir brauchen X nicht mehr", "Profil archivieren", "Agent loswerden", "nicht mehr brauchen".
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Agent entlassen

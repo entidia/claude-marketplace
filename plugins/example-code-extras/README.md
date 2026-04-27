@@ -20,7 +20,7 @@ Install through the marketplace from the repository root:
 
 ```bash
 claude plugin marketplace add .
-claude plugin install example-code-extras@claude-marketplace
+claude plugin install example-code-extras@entidia-marketplace
 ```
 
 For local development, run the plugin directly:

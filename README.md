@@ -20,14 +20,14 @@ When this repository is available locally, add it as a Claude plugin marketplace
 
 ```bash
 claude plugin marketplace add ./claude-marketplace
-claude plugin install deptai@claude-marketplace
+claude plugin install deptai@entidia-marketplace
 ```
 
 If you are already in the repository root, use:
 
 ```bash
 claude plugin marketplace add .
-claude plugin install deptai@claude-marketplace
+claude plugin install deptai@entidia-marketplace
 ```
 
 Marketplace installation reads `.claude-plugin/marketplace.json` and resolves each plugin from its `source` path.
@@ -36,7 +36,7 @@ For GitHub-based installation from Claude Code, register the GitHub marketplace 
 
 ```text
 /plugin marketplace add entidia/claude-marketplace
-/plugin install deptai@claude-marketplace
+/plugin install deptai@entidia-marketplace
 ```
 
 ## ZIP Installation

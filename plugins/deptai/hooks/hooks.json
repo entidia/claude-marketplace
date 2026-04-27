@@ -1,14 +1,16 @@
 {
-  "SessionStart": [
-    {
-      "matcher": "",
-      "hooks": [
-        {
-          "type": "command",
-          "command": "cat ${CLAUDE_PLUGIN_ROOT}/hooks/session-start.md",
-          "timeout": 10
-        }
-      ]
-    }
-  ]
+  "description": "Loads DeptAi session-start instructions when a Claude session starts.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat ${CLAUDE_PLUGIN_ROOT}/hooks/session-start.md",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
 }

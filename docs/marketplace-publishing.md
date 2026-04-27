@@ -26,4 +26,4 @@ Maintain versions carefully:
 - Keep plugin `CHANGELOG.md` files current.
 - Package ZIP releases from plugin roots, not from the marketplace root.
 
-For a GitHub release of version 1.0.2, publish the repository at `entidia/claude-marketplace`, tag the release as `v1.0.2`, and attach the generated plugin ZIPs from `dist/` as release assets.
+For a GitHub release of version 1.0.3, publish the repository at `entidia/claude-marketplace`, tag the release as `v1.0.3`, and attach the generated plugin ZIPs from `dist/` as release assets.
