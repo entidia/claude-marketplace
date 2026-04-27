@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "claude-marketplace",
+  "name": "entidia-marketplace",
   "version": "1.0.2",
   "description": "Claude plugin marketplace with DeptAi and installable example plugins.",
   "owner": {
