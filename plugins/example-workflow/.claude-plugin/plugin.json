@@ -1,0 +1,13 @@
+{
+  "name": "example-workflow",
+  "version": "1.0.0",
+  "description": "Workflow plugin with reusable skills, commands and agents.",
+  "author": {
+    "name": "Markus Deuerlein",
+    "email": "deuerlein@entidia.de"
+  },
+  "homepage": "https://github.com/entidia/claude-marketplace/tree/main/plugins/example-workflow",
+  "repository": "https://github.com/entidia/claude-marketplace",
+  "license": "MIT",
+  "keywords": ["workflow", "review", "automation"]
+}

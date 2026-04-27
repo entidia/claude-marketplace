@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "claude-marketplace",
+  "version": "1.0.2",
+  "description": "Claude plugin marketplace with DeptAi and installable example plugins.",
+  "owner": {
+    "name": "entidia (Markus Deuerlein)",
+    "email": "deuerlein@entidia.de"
+  },
+  "plugins": [
+    {
+      "name": "deptai",
+      "source": "./plugins/deptai",
+      "description": "Virtuelle KI-Niederlassung — baue dir mit wenigen Klicks ein Team aus KI-Agenten, das fuer dich arbeitet.",
+      "version": "1.0.2",
+      "author": {
+        "name": "Markus Deuerlein",
+        "email": "deuerlein@entidia.de"
+      },
+      "homepage": "https://github.com/entidia/claude-marketplace",
+      "repository": "https://github.com/entidia/claude-marketplace",
+      "category": "productivity",
+      "license": "MIT",
+      "keywords": [
+        "niederlassung",
+        "agents",
+        "team",
+        "research",
+        "hiring",
+        "deutsch",
+        "cowork"
+      ]
+    },
+    {
+      "name": "example-workflow",
+      "description": "Workflow plugin with skills, commands, agents and optional MCP configuration.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Markus Deuerlein",
+        "email": "deuerlein@entidia.de"
+      },
+      "source": "./plugins/example-workflow",
+      "category": "productivity",
+      "homepage": "https://github.com/entidia/claude-marketplace/tree/main/plugins/example-workflow",
+      "repository": "https://github.com/entidia/claude-marketplace",
+      "license": "MIT",
+      "keywords": ["workflow", "review", "automation"]
+    },
+    {
+      "name": "example-code-extras",
+      "description": "Claude Code specific plugin with hooks, monitors, commands and executable helpers.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Markus Deuerlein",
+        "email": "deuerlein@entidia.de"
+      },
+      "source": "./plugins/example-code-extras",
+      "category": "development",
+      "homepage": "https://github.com/entidia/claude-marketplace/tree/main/plugins/example-code-extras",
+      "repository": "https://github.com/entidia/claude-marketplace",
+      "license": "MIT",
+      "keywords": ["claude-code", "hooks", "monitors", "developer-tools"]
+    }
+  ]
+}

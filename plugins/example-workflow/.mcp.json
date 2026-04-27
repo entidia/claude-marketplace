@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "example-workflow-tools": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/server.js"],
+      "env": {
+        "PLUGIN_DATA": "${CLAUDE_PLUGIN_DATA}"
+      }
+    }
+  }
+}

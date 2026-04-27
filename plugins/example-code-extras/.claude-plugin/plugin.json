@@ -1,0 +1,13 @@
+{
+  "name": "example-code-extras",
+  "version": "1.0.0",
+  "description": "Claude Code specific plugin with hooks, monitors and helper scripts.",
+  "author": {
+    "name": "Markus Deuerlein",
+    "email": "deuerlein@entidia.de"
+  },
+  "homepage": "https://github.com/entidia/claude-marketplace/tree/main/plugins/example-code-extras",
+  "repository": "https://github.com/entidia/claude-marketplace",
+  "license": "MIT",
+  "keywords": ["claude-code", "hooks", "monitors", "developer-tools"]
+}
